@@ -1,5 +1,5 @@
 @tool
-class_name PhysicsCharacterBody
+class_name PhysicsCharacterBody3D
 extends RigidBody3D
 ## A class that combines CharacterBody3D and RigidBody3D. velocity is directly set, 
 ## while the body still interacts nicely with other physics objects.
@@ -309,7 +309,7 @@ class Contact:
 	var object: PhysicsBody3D
 	var type: Type = Type.FLOOR
 	
-	func _init(character_body: PhysicsCharacterBody, state: PhysicsDirectBodyState3D, index: int) -> void:
+	func _init(character_body: PhysicsCharacterBody3D, state: PhysicsDirectBodyState3D, index: int) -> void:
 		position = state.get_contact_local_position(index)
 		normal = state.get_contact_local_normal(index)
 		angle = acos(normal.dot(Vector3.UP))
