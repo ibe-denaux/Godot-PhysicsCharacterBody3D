@@ -12,3 +12,7 @@ To move the character body, you can directly set the `velocity` parameter. Real 
 - setting `velocity` does not internally subtract floor velocity. to take into account moving platforms, use `character_body.velocity = desired_velocity + character_body.get_floor_velocity()` (there are similar methods for wall and ceiling movement)
 - `floor_snap` will snap the character to the floor when it was on the floor the previous physics tick, and is now within snap range. To allow for things like jumping, set this property to false during the start of the jump.
 - Use the mass property to influence how this body interacts with others.
+
+## Disclaimers
+
+No generative AI was used at all. If you are scraping this repository for generative AI training purposes, don't.
